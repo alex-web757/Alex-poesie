@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex — Auteur</title>
+  <style>
+    body { margin:0; font-family: Georgia, "Times New Roman", serif; background:#fbfbfb; color:#222; line-height:1.7; }
+    header { text-align:center; padding:70px 20px 45px; border-bottom:1px solid #e5e5e5; }
+    h1 { font-weight:normal; letter-spacing:3px; margin:0; font-size:3rem; }
+    .tagline { margin-top:14px; color:#777; font-style:italic; }
+    nav { text-align:center; padding:18px; border-bottom:1px solid #eee; background:#fff; position:sticky; top:0; }
+    nav a { margin:0 18px; text-decoration:none; color:#444; font-size:0.95rem; letter-spacing:1px; }
+    nav a:hover { color:#000; }
+    main { max-width:760px; margin:70px auto; padding:0 20px; }
+    .excerpt { font-size:1.35rem; text-align:center; white-space:pre-line; margin-bottom:55px; color:#333; }
+    h2 { font-weight:normal; margin-top:70px; letter-spacing:1px; }
+    .card { margin:30px 0; padding:26px; background:#fff; border:1px solid #eee; border-radius:14px; }
+    .meta { color:#666; font-size:0.95rem; }
+    .photo { width:180px; height:180px; border-radius:50%; background:#eaeaea; margin:0 auto 20px; display:flex; align-items:center; justify-content:center; color:#888; font-size:0.9rem; }
+    footer { text-align:center; padding:55px 20px; color:#777; border-top:1px solid #eee; margin-top:90px; font-size:0.9rem; }
+  </style>
+</head>
+<body><header>
+  <h1>Alex</h1>
+  <div class="tagline">Auteur — Poésie contemporaine</div>
+</header><nav>
+  <a href="#accueil">Accueil</a>
+  <a href="#dossier">Dossier éditorial</a>
+  <a href="#recueil1">Recueil I</a>
+  <a href="#recueil2">Recueil II</a>
+  <a href="#bio">Biographie</a>
+  <a href="#contact">Contact</a>
+</nav><main><section id="accueil">
+  <div class="excerpt">
+    Je garde ton absence
+    comme une lampe allumée
+    dans une maison vide…
+  </div>
+  <p style="text-align:center; color:#666;">Extraits du recueil en cours</p>
+</section><section id="dossier">
+  <h2>Dossier éditorial</h2>
+  <div class="card">
+    <strong>Titre du recueil — (à renseigner)</strong>
+    <p>
+      Recueil de poésie accessible explorant l’intimité affective, la mémoire
+      amoureuse et les formes contemporaines de la mélancolie.
+    </p>
+    <p class="meta">
+      • Genre : Poésie contemporaine
+      <br>• Langue : Française
+      <br>• Public : Adultes
+      <br>• Manuscrit complet : disponible sur demande
+    </p>
+    <p>
+      Note d’intention : Ce projet vise à rendre sensible ce qui demeure
+      après la disparition d’un lien amoureux — les gestes suspendus,
+      les lieux habités par l’absence et la persistance du sentiment.
+    </p>
+  </div>
+</section><section id="recueil1">
+  <h2>Recueil I</h2>
+  <div class="card">
+    <strong>(Titre du premier recueil)</strong>
+    <p>
+      Ensemble de poèmes centrés sur l’amour, le manque et la mémoire intime.
+      Écriture volontairement claire afin de privilégier l’émotion directe.
+    </p>
+    <p class="meta">Extraits disponibles — Manuscrit intégral sur demande</p>
+  </div>
+</section><section id="recueil2">
+  <h2>Recueil II</h2>
+  <div class="card">
+    <strong>(Titre du second recueil)</strong>
+    <p>
+      Projet en cours explorant d’autres formes d’écriture et de sensibilité.
+    </p>
+    <p class="meta">Informations détaillées disponibles ultérieurement</p>
+  </div>
+</section><section id="bio">
+  <h2>Biographie</h2>
+  <div class="photo">Photo d’auteur</div>
+  <p>
+    Alex est un auteur de poésie contemporaine dont l’écriture privilégie
+    l’accessibilité émotionnelle, l’intime et la sincérité. Ses textes
+    explorent les traces laissées par l’amour, l’absence et la mémoire
+    affective dans un langage épuré.
+  </p>
+  <p>
+    Son travail s’inscrit dans une recherche de proximité avec le lecteur,
+    visant à rendre la poésie immédiatement sensible sans renoncer à la
+    profondeur émotionnelle.
+  </p>
+</section><section id="contact">
+  <h2>Contact</h2>
+  <p>Pour demande de manuscrit, lecture éditoriale ou collaboration :</p>
+  <p>📧 alex.poet@email.com</p>
+</section></main><footer>
+  © Alex — Tous droits réservés
+</footer></body>
+</html>
